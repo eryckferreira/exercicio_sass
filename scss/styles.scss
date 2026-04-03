@@ -1,0 +1,11 @@
+// =============================================
+// styles.scss — Arquivo principal
+// Importa todos os módulos do projeto
+// =============================================
+
+@use 'variables';
+@use 'reset';
+@use 'layout';
+@use 'header';
+@use 'products';
+@use 'responsive';

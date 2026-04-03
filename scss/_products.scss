@@ -1,0 +1,49 @@
+@use 'variables' as v;
+
+// =====================
+// Seção principal
+// =====================
+section {
+    padding: v.$section-padding 0;
+}
+
+// =====================
+// Grid de produtos
+// =====================
+.products {
+    margin-top: v.$products-margin-top;
+    display: grid;
+    grid-template-columns: v.$grid-cols-desktop;
+    column-gap: v.$grid-col-gap-desktop;
+    row-gap: v.$grid-row-gap;
+    width: 100%;
+}
+
+// =====================
+// Card de produto
+// =====================
+.product-item {
+
+    img {
+        width: 100%;
+        border-radius: v.$border-radius-image;
+    }
+}
+
+// =====================
+// Botão de produto
+// =====================
+.product-button {
+    display: block;
+    background-color: v.$color-success;
+    color: v.$color-white;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: v.$border-radius-button;
+    margin-top: 8px;
+    text-decoration: none;
+
+    &:hover {
+        background-color: v.$color-success-hover;
+    }
+}

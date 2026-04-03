@@ -1,0 +1,48 @@
+// =====================
+// Cores
+// =====================
+$color-primary:       #182C61;
+$color-success:       #44bd32;
+$color-success-hover: #4cd137;
+$color-background:    #f5f6fa;
+$color-white:         #fff;
+
+// =====================
+// Tipografia
+// =====================
+$font-family-base: Roboto, sans-serif;
+
+// =====================
+// Layout
+// =====================
+$container-max-width:        1024px;
+$container-max-width-tablet: 80%;
+
+// =====================
+// Espaçamentos
+// =====================
+$header-padding:        16px;
+$section-padding:       56px;
+$products-margin-top:   40px;
+$menu-item-margin-left: 24px;
+
+// =====================
+// Bordas
+// =====================
+$border-radius-image:  16px;
+$border-radius-button: 8px;
+
+// =====================
+// Grid de produtos
+// =====================
+$grid-cols-desktop: repeat(3, 32.66%);
+$grid-cols-tablet:  repeat(2, 48.5%);
+$grid-col-gap-desktop: 1%;
+$grid-col-gap-tablet:  3%;
+$grid-row-gap:         4%;
+
+// =====================
+// Breakpoints
+// =====================
+$breakpoint-tablet: 1023px;
+$breakpoint-mobile: 767px;

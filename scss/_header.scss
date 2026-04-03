@@ -1,0 +1,35 @@
+@use 'variables' as v;
+
+// =====================
+// Header
+// =====================
+header {
+    background-color: v.$color-primary;
+    position: sticky;
+    top: 0;
+    left: 0;
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: v.$header-padding 0;
+    }
+}
+
+// =====================
+// Menu de navegação
+// =====================
+.menu {
+    display: flex;
+
+    li {
+        font-weight: bold;
+        margin-left: v.$menu-item-margin-left;
+
+        a {
+            color: v.$color-white;
+            text-decoration: none;
+        }
+    }
+}

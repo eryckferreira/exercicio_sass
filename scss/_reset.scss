@@ -1,0 +1,19 @@
+@use 'variables' as v;
+
+// =====================
+// Reset global
+// =====================
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: v.$font-family-base;
+}
+
+body {
+    background-color: v.$color-background;
+}
+
+li {
+    list-style: none;
+}

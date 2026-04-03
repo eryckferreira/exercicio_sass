@@ -1,0 +1,28 @@
+@use 'variables' as v;
+
+// =====================
+// Tablet (até 1023px)
+// =====================
+@media screen and (max-width: v.$breakpoint-tablet) {
+    .container {
+        max-width: v.$container-max-width-tablet;
+    }
+
+    .products {
+        grid-template-columns: v.$grid-cols-tablet;
+        column-gap: v.$grid-col-gap-tablet;
+    }
+}
+
+// =====================
+// Mobile (até 767px)
+// =====================
+@media screen and (max-width: v.$breakpoint-mobile) {
+    .products {
+        display: block;
+    }
+
+    .product-item {
+        margin-bottom: 32px;
+    }
+}
